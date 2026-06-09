@@ -64,8 +64,8 @@ child1.add_child(grandchild2)
 
 child2.add_child(grandchild3)
 
-root.display()
-#bfs(root)
+#root.display()
+bfs(child2)
 
-print(find_node(root, "Root"))
+#print(find_node(root, "Root"))
 #print(tree_depth(root))

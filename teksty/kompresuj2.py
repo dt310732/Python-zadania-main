@@ -5,7 +5,6 @@ def helper(napis: str):
 
     bloki = []
     blok = napis[0]
-
     for index in range(1, len(napis)):
         if napis[index] == napis[index - 1]:
             blok += napis[index]
@@ -17,4 +16,12 @@ def helper(napis: str):
 
     return bloki
 
-print(helper("aabcd"))
+def zlicz(bloki):
+    wynik = ""
+
+    for slowo in bloki:
+        wynik += slowo[0] + str(len(slowo))
+    
+    return wynik
+print(helper("abcd"))
+#print(zlicz(helper("aabcdd")))

@@ -25,5 +25,3 @@ def kompresuj(napis: str) -> str:
         wynik += blok[0] + str(len(blok))
 
     return wynik
-
-print(kompresuj(""))          

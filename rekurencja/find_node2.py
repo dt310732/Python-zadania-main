@@ -23,6 +23,34 @@ def find_node(node, target):
 
     return False
 
+def bfs(root):
+    queue = [root]
+    index = 0 
+    while index < len(queue):
+        current = queue[index]
+        index += 1
+
+        print(current.name, end=" ")
+
+        queue += current.children
+
+def tree_depth(root):
+    depth = 0 
+    level = [root]
+
+    while level:
+        depth += 1
+
+        next_level = []
+
+        for node in level:
+            next_level += node.children 
+
+        level = next_level
+    
+    return depth
+
+
 root = Node("Root")
 child1 = Node("Child1")
 child2 = Node("Child2")
@@ -44,7 +72,8 @@ child2.add_child(grandchild4)
 
 grandchild1.add_child(grandgrandchild1)
 
-print(find_node(root ,"Grandgrandchild11"))
-
+#print(find_node(root ,"Grandgrandchild11"))
+print(tree_depth(root))
+#bfs(root)
 #root.display()
 
